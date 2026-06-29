@@ -480,6 +480,29 @@ body.menu-open .mobile-menu { opacity: 1; pointer-events: auto; }
 .showcase-row figcaption { margin-top: 12px; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 
 /* ============================================================
+   REVIEWS (Google / Trustindex)
+   ============================================================ */
+.reviews { padding: clamp(90px, 12vw, 150px) clamp(20px, 4vw, 48px); background: var(--bg); }
+.reviews-note { font-size: 0.84rem; color: var(--muted); margin-top: 16px; font-style: italic; }
+.review-grid { max-width: var(--maxw); margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.review-card {
+  background: rgba(244,236,221,0.04); border: 1px solid var(--line); border-radius: 12px;
+  padding: 30px; display: flex; flex-direction: column; gap: 16px;
+  transition: transform 0.4s var(--ease), border-color 0.4s;
+}
+.review-card:hover { transform: translateY(-5px); border-color: rgba(214,162,74,0.4); }
+.review-stars { color: var(--brass); letter-spacing: 3px; font-size: 0.95rem; }
+.review-card blockquote { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.12rem; line-height: 1.6; color: var(--paper); }
+.review-card figcaption { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+.review-avatar { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--brass); color: var(--ink); font-weight: 600; font-size: 1.05rem; }
+.review-who { display: flex; flex-direction: column; }
+.review-who strong { font-weight: 500; font-size: 0.94rem; }
+.review-who em { font-style: normal; font-size: 0.72rem; color: var(--muted); letter-spacing: 0.08em; }
+.review-g { width: 20px; height: 20px; margin-left: auto; opacity: 0.9; }
+.reviews-cta { text-align: center; margin-top: 48px; }
+@media (max-width: 900px) { .review-grid { grid-template-columns: 1fr; max-width: 520px; } }
+
+/* ============================================================
    PHILOSOPHY
    ============================================================ */
 .philosophy { padding: clamp(90px, 12vw, 160px) clamp(24px, 5vw, 48px); background: var(--bg-2); text-align: center; }
