@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — VI Woodcraft | Custom Laser-Cut Wood Décor</title>
+  <meta name="description" content="Browse VI Woodcraft's handmade collection — cribbage boards, welcome &amp; hello signs, Christmas and Halloween décor, and scenic hexagon boxes, all laser-cut on Vancouver Island." />
+  <meta name="theme-color" content="#1a130d" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a130d'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='%23d6a24a' text-anchor='middle'%3EVI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-loading" data-page="gallery">
+
+<nav id="main-nav">
+  <a href="index.html" class="nav-logo">VI <span>Woodcraft</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#making">The Making</a></li>
+    <li><a href="index.html#collections">Collections</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="https://www.viwoodcraft.com/shop-2" class="nav-cta" target="_blank" rel="noopener">Shop</a>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <ul class="mobile-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#making">The Making</a></li>
+    <li><a href="index.html#collections">Collections</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="https://www.viwoodcraft.com/shop-2" class="mobile-cta" target="_blank" rel="noopener">Visit the Shop</a></li>
+  </ul>
+</div>
+
+<header class="page-hero short">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="page-hero-inner">
+    <p class="eyebrow reveal">The Gallery</p>
+    <h1 class="page-title reveal">A handmade<br/><em>portfolio.</em></h1>
+    <p class="page-lead reveal">Every piece is fully customizable. See something you love? <a href="https://www.viwoodcraft.com/shop-2" target="_blank" rel="noopener" class="inline-link">visit the shop</a> or <a href="contact.html" class="inline-link">request a custom version</a>.</p>
+  </div>
+</header>
+
+<div class="gallery-filters" id="gallery-filters">
+  <button class="active" data-cat="all">All</button>
+  <button data-cat="cribbage">Cribbage Boards</button>
+  <button data-cat="signs">Welcome &amp; Hello Signs</button>
+  <button data-cat="christmas">Christmas</button>
+  <button data-cat="halloween">Halloween</button>
+  <button data-cat="hexagon">Hexagon Boxes</button>
+</div>
+
+<section class="gallery-grid" id="gallery-grid">
+  <!-- Cribbage -->
+  <figure class="gal-item" data-cat="cribbage"><img src="images/products/cribbage-seahawks.jpg" alt="Seattle Seahawks 4-player stadium cribbage board" loading="lazy" /><figcaption>Seattle Seahawks · 4-Player</figcaption></figure>
+  <figure class="gal-item" data-cat="cribbage"><img src="images/products/cribbage-rangers.jpg" alt="New York Rangers 4-player cribbage board" loading="lazy" /><figcaption>New York Rangers · 4-Player</figcaption></figure>
+  <figure class="gal-item" data-cat="cribbage"><img src="images/products/cribbage-wolverines.jpg" alt="Michigan Wolverines 4-player cribbage board" loading="lazy" /><figcaption>Michigan Wolverines · 4-Player</figcaption></figure>
+  <figure class="gal-item" data-cat="cribbage"><img src="images/products/cribbage-hockey-ring.jpg" alt="Hockey ring 4-player cribbage board" loading="lazy" /><figcaption>Hockey Ring · 4-Player</figcaption></figure>
+  <figure class="gal-item" data-cat="cribbage"><img src="images/products/cribbage-greg-moore.jpg" alt="Greg Moore Raceway cribbage board" loading="lazy" /><figcaption>Greg Moore Raceway</figcaption></figure>
+  <!-- Signs -->
+  <figure class="gal-item" data-cat="signs"><img src="images/featured/orca-welcome.png" alt="Orca welcome sign" loading="lazy" /><figcaption>Orca · Welcome Sign</figcaption></figure>
+  <figure class="gal-item" data-cat="signs"><img src="images/featured/orca-bc-sign.png" alt="Orca British Columbia sign" loading="lazy" /><figcaption>Orca · British Columbia</figcaption></figure>
+  <figure class="gal-item" data-cat="signs"><img src="images/featured/vi-sunflower.png" alt="Vancouver Island sunflower welcome sign" loading="lazy" /><figcaption>Vancouver Island · Sunflower</figcaption></figure>
+  <figure class="gal-item" data-cat="signs"><img src="images/featured/two-dogs-welcome.jpg" alt="Two dogs engraved welcome sign" loading="lazy" /><figcaption>Two Dogs · Welcome Sign</figcaption></figure>
+  <figure class="gal-item" data-cat="signs"><img src="images/products/hello-sunflower.png" alt="Sunflower hello sign" loading="lazy" /><figcaption>Sunflower · Hello Sign</figcaption></figure>
+  <figure class="gal-item" data-cat="signs"><img src="images/products/hello-sunflower2.png" alt="Pumpkin and sunflower hello sign" loading="lazy" /><figcaption>Pumpkin &amp; Sunflower · Hello</figcaption></figure>
+  <figure class="gal-item" data-cat="signs"><img src="images/products/hello-cardinal.png" alt="Cardinal hello sign" loading="lazy" /><figcaption>Cardinal · Hello Sign</figcaption></figure>
+  <!-- Christmas -->
+  <figure class="gal-item" data-cat="christmas"><img src="images/products/xmas-hohoho-santa.png" alt="HO HO HO Santa Christmas sign" loading="lazy" /><figcaption>HO HO HO · Santa</figcaption></figure>
+  <figure class="gal-item" data-cat="christmas"><img src="images/products/xmas-hohoho-snowman.png" alt="HO HO HO snowman Christmas sign" loading="lazy" /><figcaption>HO HO HO · Snowman</figcaption></figure>
+  <figure class="gal-item" data-cat="christmas"><img src="images/products/xmas-hohoho-elf.png" alt="HO HO HO elf Christmas sign" loading="lazy" /><figcaption>HO HO HO · Elf</figcaption></figure>
+  <figure class="gal-item" data-cat="christmas"><img src="images/products/xmas-joy-santa.png" alt="JOY Santa Christmas sign" loading="lazy" /><figcaption>JOY · Santa</figcaption></figure>
+  <figure class="gal-item" data-cat="christmas"><img src="images/products/xmas-joy-rudolf.png" alt="JOY Rudolf Christmas sign" loading="lazy" /><figcaption>JOY · Rudolf</figcaption></figure>
+  <!-- Halloween -->
+  <figure class="gal-item" data-cat="halloween"><img src="images/products/hw-witch.jpg" alt="Witch Halloween wall hanger" loading="lazy" /><figcaption>Witch</figcaption></figure>
+  <figure class="gal-item" data-cat="halloween"><img src="images/products/hw-frankenstein.jpg" alt="Frankenstein Halloween wall hanger" loading="lazy" /><figcaption>Frankenstein</figcaption></figure>
+  <figure class="gal-item" data-cat="halloween"><img src="images/products/hw-mummy.jpg" alt="Mummy Halloween wall hanger" loading="lazy" /><figcaption>Mummy</figcaption></figure>
+  <figure class="gal-item" data-cat="halloween"><img src="images/products/hw-boobees.jpg" alt="Boo Bees Halloween wall hanger" loading="lazy" /><figcaption>Boo Bees</figcaption></figure>
+  <figure class="gal-item" data-cat="halloween"><img src="images/products/hw-boocat.jpg" alt="Boo cat Halloween wall hanger" loading="lazy" /><figcaption>Boo Cat</figcaption></figure>
+  <!-- Hexagon -->
+  <figure class="gal-item" data-cat="hexagon"><img src="images/products/hex-cabin.jpg" alt="Cabin scenic hexagon box" loading="lazy" /><figcaption>Cabin · Hexagon Box</figcaption></figure>
+  <figure class="gal-item" data-cat="hexagon"><img src="images/products/hex-hummingbird.jpg" alt="Hummingbird hexagon box" loading="lazy" /><figcaption>Hummingbird · Hexagon Box</figcaption></figure>
+  <figure class="gal-item" data-cat="hexagon"><img src="images/products/hex-butterfly.jpg" alt="Butterfly hexagon box" loading="lazy" /><figcaption>Butterfly · Hexagon Box</figcaption></figure>
+  <figure class="gal-item" data-cat="hexagon"><img src="images/products/hex-deckchairs.jpg" alt="Deck chairs hexagon box" loading="lazy" /><figcaption>Deck Chairs · Hexagon Box</figcaption></figure>
+  <figure class="gal-item" data-cat="hexagon"><img src="images/products/hex-cross.jpg" alt="Cross hexagon box" loading="lazy" /><figcaption>Cross · Hexagon Box</figcaption></figure>
+</section>
+
+<section class="cta">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <p class="eyebrow reveal">Don't see it?</p>
+  <h2 class="cta-title reveal">We make<br/><em>custom, too.</em></h2>
+  <p class="cta-sub reveal">Your team, your pet, your place — almost anything can become a layered VI Woodcraft piece.</p>
+  <div class="hero-actions reveal">
+    <a href="contact.html" class="btn btn-primary">Request a Custom Piece</a>
+    <a href="https://www.viwoodcraft.com/shop-2" class="btn btn-ghost" target="_blank" rel="noopener">Visit the Shop</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">VI <span>Woodcraft</span></div>
+      <p>Custom laser cutting &amp; engraving, hand-finished on Vancouver Island. Crafting memories, your way.</p>
+      <!-- Replace href="#" with the real Facebook / Instagram URLs when ready -->
+      <div class="footer-social">
+        <a href="#" aria-label="VI Woodcraft on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+        <a href="#" aria-label="VI Woodcraft on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.62c-3.15 0-3.5.01-4.74.07-1.14.05-1.76.24-2.17.4-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.41-.35 1.03-.4 2.17-.06 1.24-.07 1.59-.07 4.74s.01 3.5.07 4.74c.05 1.14.24 1.76.4 2.17.21.55.47.94.88 1.35.41.41.8.67 1.35.88.41.16 1.03.35 2.17.4 1.24.06 1.59.07 4.74.07s3.5-.01 4.74-.07c1.14-.05 1.76-.24 2.17-.4.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.41.35-1.03.4-2.17.06-1.24.07-1.59.07-4.74s-.01-3.5-.07-4.74c-.05-1.14-.24-1.76-.4-2.17-.21-.55-.47-.94-.88-1.35-.41-.41-.8-.67-1.35-.88-.41-.16-1.03-.35-2.17-.4-1.24-.06-1.59-.07-4.74-.07zm0 2.76a5.46 5.46 0 1 1 0 10.92 5.46 5.46 0 0 1 0-10.92zm0 9a3.54 3.54 0 1 0 0-7.08 3.54 3.54 0 0 0 0 7.08zm6.95-9.22a1.28 1.28 0 1 1-2.56 0 1.28 1.28 0 0 1 2.56 0z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="index.html#making">The Making</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:+12508831522">250-883-1522</a>
+      <a href="mailto:sales@viwoodcraft.com">sales@viwoodcraft.com</a>
+      <span>Victoria, British Columbia</span>
+      <a href="https://www.viwoodcraft.com/shop-2" target="_blank" rel="noopener">Online Shop</a>
+    </div>
+  </div>
+  <div class="footer-base">
+    <span>© <span id="year">2026</span> VI Woodcraft. All rights reserved.</span>
+    <span>Handmade on Vancouver Island 🇨🇦</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
